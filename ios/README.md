@@ -29,7 +29,7 @@ bash build.sh
 
 ## 路线 C：GitHub Actions（云端 Mac，仓库已配好）
 
-`.github/workflows/ios-ipa.yml`，手动触发（Actions → Build iOS IPA → Run workflow），
+仓库里 `ios/ci/ios-ipa.yml`（复制到 `.github/workflows/ios-ipa.yml` 即可启用），手动触发（Actions → Build iOS IPA → Run workflow），
 在 `macos-14` runner 上用 xcodebuild 打包，产物传成 Actions artifact 并附到 Release。
 不用自己有 Mac。
 
