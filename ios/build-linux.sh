@@ -36,8 +36,8 @@ echo "==> 组装 .app"
 sed -e "s/\$(EXECUTABLE_NAME)/$APP_NAME/g" \
     -e "s/\$(PRODUCT_BUNDLE_IDENTIFIER)/$BUNDLE_ID/g" \
     -e "s/\$(PRODUCT_NAME)/$APP_NAME/g" \
-    -e "s/\$(MARKETING_VERSION)/1.0/g" \
-    -e "s/\$(CURRENT_PROJECT_VERSION)/1/g" \
+    -e "s/\$(MARKETING_VERSION)/2.0/g" \
+    -e "s/\$(CURRENT_PROJECT_VERSION)/2/g" \
     $APP_NAME/Info.plist > $APP/Info.plist
 printf 'APPL????' > $APP/PkgInfo
 cp -R $APP_NAME/Game $APP/Game
